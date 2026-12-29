@@ -1,20 +1,18 @@
-# Spring Boot: análisis y demostración
-
-Taller de la Unidad D de **Arquitectura y Servicios de Internet** (Máster, Universidad de Burgos, 2026).
+# Smart Campus API con Spring Boot
 
 Autor: Noel Del Río González
 
 ## Qué es
 
-Análisis de Spring Boot como framework para aplicaciones web modernas y distribuidas. La demostración usa la API REST
-del Smart Campus de la práctica 1: una petición seguida con el depurador, la validación con un 400, Swagger y dos
-réplicas en Docker detrás de nginx.
+API REST que gestiona los sensores, las aulas, las medidas y las incidencias de un campus, hecha con Spring Boot. La
+demostración enseña una petición seguida con el depurador, la validación con un 400, Swagger y dos réplicas en Docker
+detrás de nginx, que reparte las peticiones y sigue respondiendo si una se cae.
 
 ## Contenido
 
 | Carpeta | Descripción |
 | --- | --- |
-| `smart-campus-api/` | API REST de la práctica 1 (Java 21 y Spring Boot 3.5) |
+| `smart-campus-api/` | API REST (Java 21 y Spring Boot 3.5), con sus pruebas |
 | `sql/` | Tablas y datos de ejemplo de MySQL |
 | `demo/` | MySQL, dos réplicas de la API y nginx con Docker Compose, y la colección de Postman |
 

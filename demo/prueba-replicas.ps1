@@ -1,4 +1,4 @@
-# prueba-replicas.ps1 - Demo del Taller D. Pide la lista de sensores al balanceador (puerto 8090) cada segundo y
+# prueba-replicas.ps1 - Pide la lista de sensores al balanceador (puerto 8090) cada segundo y
 # dice que replica ha contestado (cabecera X-Replica que pone nginx). Ctrl+C para parar.
 # Sin tildes a proposito: PowerShell 5.1 lee los .ps1 sin BOM como ANSI.
 $Host.UI.RawUI.WindowTitle = 'Demo replicas'

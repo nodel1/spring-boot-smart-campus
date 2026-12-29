@@ -3,7 +3,7 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
-    <!-- Spring Boot 3 porque lo pide el enunciado (Initializr ya solo genera la 4) -->
+    <!-- Spring Boot 3 (Initializr ya solo genera la 4) -->
     <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
@@ -15,7 +15,7 @@
     <artifactId>smart-campus-api</artifactId>
     <version>1.0.0</version>
     <name>smart-campus-api</name>
-    <description>API REST para Smart Campus (ASI, práctica 1)</description>
+    <description>API REST para Smart Campus</description>
 
     <properties>
         <java.version>21</java.version>

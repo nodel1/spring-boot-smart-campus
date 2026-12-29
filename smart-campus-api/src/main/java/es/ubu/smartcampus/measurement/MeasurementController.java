@@ -8,7 +8,7 @@ import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
 
-// las medidas no vienen en la lista del enunciado: van anidadas en el sensor porque siempre son de uno
+// las medidas van anidadas en el sensor porque siempre son de uno
 @RestController
 @RequestMapping("/api")
 @Tag(name = "Medidas")

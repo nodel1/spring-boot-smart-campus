@@ -1,4 +1,4 @@
-# Imagen de la API de la PR1 para la demo del Taller D. Dos fases: en la primera se compila con Maven y en la
+# Imagen de la API para la demo. Dos fases: en la primera se compila con Maven y en la
 # segunda solo queda Java y el .jar, que es lo único que hace falta para ejecutarla (el servidor va dentro).
 FROM maven:3.9-eclipse-temurin-21 AS compilar
 WORKDIR /app

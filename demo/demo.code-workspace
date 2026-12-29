@@ -1,5 +1,5 @@
 {
-	// Espacio de trabajo de VS Code para la demo: abre el proyecto de la PR1 sin añadirle nada
+	// Espacio de trabajo de VS Code para la demo: abre el proyecto de la API sin añadirle nada
 	// y trae la configuración del depurador (engancharse a la API que arranca arranca-api-depuracion.cmd).
 	"folders": [
 		{ "path": "../smart-campus-api" }
@@ -14,7 +14,7 @@
 		"configurations": [
 			{
 				"type": "java",
-				"name": "Adjuntar a la API (Taller D)",
+				"name": "Adjuntar a la API",
 				"request": "attach",
 				"hostName": "localhost",
 				"port": 5005,

@@ -1,6 +1,6 @@
-# MySQL de la práctica 1. Arranque: docker compose up -d   Parada: docker compose down
-# nombre propio del proyecto para que no choque con otra copia (la PR2 parte de esta)
-name: smart-campus-pr1
+# MySQL de la API. Arranque: docker compose up -d   Parada: docker compose down
+# nombre propio del proyecto para que no choque con otra copia
+name: smart-campus-api
 
 services:
   mysql:
@@ -14,7 +14,7 @@ services:
       - "3307:3306"   # 3307 fuera para no chocar con el MySQL 8.0 instalado en Windows (3306)
     volumes:
       - mysql-data:/var/lib/mysql
-      # los scripts entregados crean y llenan la base la primera vez (se ejecutan por orden de nombre)
+      # los scripts de sql/ crean y llenan la base la primera vez (se ejecutan por orden de nombre)
       - ../sql/smart_campus_schema.sql:/docker-entrypoint-initdb.d/1_schema.sql:ro
       - ../sql/smart_campus_datos.sql:/docker-entrypoint-initdb.d/2_datos.sql:ro
     healthcheck:

@@ -1,6 +1,5 @@
 Smart Campus API
 
-Práctica 1 de Arquitectura y Servicios de Internet, Máster UBU.
 Autor: Noel Del Río González.
 
 Qué es
@@ -30,10 +29,7 @@ Para dejar la base de datos como al principio se escribe docker compose down -v 
 
 Cómo probarlo
 
-La forma más cómoda es con Postman. Se importa el archivo SmartCampus.postman_collection.json de la carpeta postman y
-se lanza la colección entera con Run collection. Tienen que salir todas las comprobaciones bien.
-
-También se puede abrir http://localhost:8080/swagger-ui.html en el navegador, donde salen todas las operaciones y se
+Se puede abrir http://localhost:8080/swagger-ui.html en el navegador, donde salen todas las operaciones y se
 pueden probar desde ahí.
 
 Qué operaciones tiene
@@ -50,8 +46,7 @@ existe.
 
 Decisiones que he tomado
 
-El enunciado no decía cómo tenían que ser las operaciones de las medidas. Las he puesto dentro de cada sensor porque una
-medida siempre pertenece a uno.
+Las operaciones de las medidas están dentro de cada sensor, porque una medida siempre pertenece a uno.
 
 Una incidencia nueva siempre empieza abierta y con la fecha del momento, así que para crearla solo se manda el título
 y la descripción. Para cerrarla se modifica y se le pone el estado CLOSED, así se queda guardada en el histórico.

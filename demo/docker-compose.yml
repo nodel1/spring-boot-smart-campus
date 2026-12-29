@@ -1,15 +1,15 @@
-# Demo del Taller D: la API de la PR1 dos veces (dos réplicas) detrás de nginx, con su MySQL.
+# Demo: la API dos veces (dos réplicas) detrás de nginx, con su MySQL.
 # Arranque: docker compose up -d --build   Parada: docker compose down -v   (sin volumen: cada arranque, datos nuevos)
-name: taller-d-demo
+name: smart-campus-demo
 
 # lo que comparten las dos réplicas: la misma imagen, hecha con el código de smart-campus-api (que no se toca)
 x-api: &api
   build:
     context: ../smart-campus-api
     dockerfile: ../demo/Dockerfile
-  image: smart-campus-api:taller-d
+  image: smart-campus-api:demo
   environment:
-    # la única diferencia con la PR1: la base de datos se llama "mysql" dentro de la red de Docker
+    # la única diferencia con arrancarla fuera de Docker: la base de datos se llama "mysql" dentro de la red de Docker
     SPRING_DATASOURCE_URL: jdbc:mysql://mysql:3306/smart_campus
   depends_on:
     mysql:
@@ -19,7 +19,7 @@ x-api: &api
 services:
   mysql:
     image: mysql:8.4
-    container_name: mysql-taller-d
+    container_name: mysql-demo
     environment:
       MYSQL_ROOT_PASSWORD: root
       MYSQL_DATABASE: smart_campus
